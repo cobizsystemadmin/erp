@@ -1,5 +1,5 @@
 export const NewCustomer = () => `
-    <h1 class="text-2xl font-bold text-slate-900 dark:text-white">New Customer</h1>
+    <h1 class="text-2xl font-bold text-slate-900 dark:text-white">New Customerssss</h1>
 
     <div class="card bg-white rounded-lg shadow-md p-6 w-full max-w-4xl">
         <div class="mb-4">
