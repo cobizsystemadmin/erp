@@ -13,4 +13,10 @@ export default defineConfig({
             '@': path.resolve(__dirname, './src'),
         },
     },
+    //Remove before production build, only for development - (Chnages not showing in the browser without this)
+    server: {
+        watch: {
+            usePolling: true,  // Better file watching on Windows
+        }
+    }
 })
