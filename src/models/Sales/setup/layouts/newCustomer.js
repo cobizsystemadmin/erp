@@ -11,7 +11,6 @@ export const NewCustomer = () => `
                 <p class="text-gray-600">Enter header details for customer</p>
             </div>
             <div class="grid grid-cols-2 gap-4">
-                
                 <!-- Row 1 -->
                 <div>
                     <label for="customerCode" class="block text-sm font-medium text-gray-700 mb-1">Customer Code</label>
@@ -137,4 +136,6 @@ export const NewCustomer = () => `
         </div>
         
     </form>
+
+    <button type="submit" class="mt-6 px-6 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700">Save Customer</button>
 `;

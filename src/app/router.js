@@ -28,7 +28,7 @@ export const ROUTES = [
 	},
 	{
 		path: '/customers/new',
-		page: () => import('@/models/sales/setup/newCustomer.js').then((m) => m.NewCustomer),
+		page: () => import('@/models/sales/setup/layouts/newCustomer.js').then((m) => m.NewCustomer),
 		guards: [requireAuth],
 		layout: [sidebarLayout],
 	},
